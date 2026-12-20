@@ -315,7 +315,7 @@ Milestone 8 so far:
 
 Morning digest, voice input, project page (`pages.yml`), AUR `hisaab-bin`.
 
-## 11. Working agreements for Claude Code
+## 11. Working agreements for AI coding sessions
 
 - Read Befikr first; mirror its folder structure, naming, conventions and component patterns.
 - Commit straight to local `main` (Conventional Commits); never push — the user pushes, and a push releases.

@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 Hisaab: private, local-first tracker for all recurring payments (subscriptions + bills), with each subscription stored as a history of priced periods. Android, Windows, Linux. Sibling of Befikr (https://github.com/oowais/befikr): same stack and feel, fully independent app; code is copied from Befikr, nothing is shared at runtime.
 
